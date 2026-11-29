@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mediarank",
+  "version": "${version}",
+  "name": "Media Rank",
+  "description": "Visual Media rank toggle button and Tab list badge.",
+  "authors": ["Yajobs"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.yajobs.mediarank.MediaRankMod"
+    ]
+  },
+  "mixins": [
+    "mediarank.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
